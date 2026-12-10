@@ -1,0 +1,3 @@
+# Несекретные значения. Токен НЕ хранится здесь — только через env:
+#   source /opt/pam-lab/secrets/terraform.env   # TF_VAR_proxmox_api_token
+ssh_public_key = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEWyGp/dcSRL49lFOg4k2uVohbfAsBQ+qsWmQdYb462x proxmox-vm"

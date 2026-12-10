@@ -1,0 +1,13 @@
+# secrets / credentials
+**/secrets.pkrvars.hcl
+**/*.save
+*.env
+terraform.tfvars
+# terraform state / plans / cache
+.terraform/
+*.tfstate
+*.tfstate.*
+tfplan
+*.tfplan
+# misc
+*.log
