@@ -1,8 +1,0 @@
-load balancer
-
-worker 1
-worker 2
-
-control,k8s
-
-BD,keycloak,vault
